@@ -1,0 +1,7 @@
+lighter-sdk
+python-dotenv
+websockets
+aiohttp
+eth-account
+pandas
+numpy
